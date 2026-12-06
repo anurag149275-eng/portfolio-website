@@ -1,0 +1,184 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#f2f2f2;
+}
+
+h1{
+    color:rgb(1, 1, 9);
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#01050c;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+#about{
+    width:80%;
+    margin:60px auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+#about h2{
+    color:#01050b;
+}
+
+#about p{
+    line-height:30px;
+    font-size:18px;
+}
+#skills{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+}
+
+#skills h2{
+    color:#01060d;
+    margin-bottom:30px;
+}
+
+.skill-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:150px;
+    padding:20px;
+    background:#01060d;
+    color:white;
+    border-radius:10px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.card:hover{
+    background:#01060d;
+    transform:scale(1.1);
+}
+#projects{
+    width:80%;
+    margin:60px auto;
+    text-align:center;
+}
+
+.project-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    width:250px;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.project-card h3{
+    color:#02060c;
+}
+#contact{
+    width:80%;
+    margin:60px auto;
+    text-align:center;
+}
+
+#contact h2{
+    color:#000308;
+    margin-bottom:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:15px;
+    font-size:16px;
+    border:1px solid gray;
+    border-radius:8px;
+}
+
+textarea{
+    height:120px;
+}
+
+form button{
+    background:#01050c;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:#000308;
+}
+footer{
+    background:#01060e;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+.social-links{
+    margin-top:15px;
+}
+
+.social-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.social-links a:hover{
+    text-decoration:underline;
+}
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #020913;
+    margin-top:30px;
+}

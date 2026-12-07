@@ -147,10 +147,13 @@ form button{
     border:none;
     border-radius:8px;
     cursor:pointer;
+    transition: all 0.3s ease;
 }
 
 form button:hover{
     background:#000308;
+    transform: translateY(-3px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 footer{
     background:#01060e;
@@ -181,4 +184,45 @@ footer{
     object-fit:cover;
     border:5px solid #020913;
     margin-top:30px;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .hero h1{
+        font-size: 32px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .profile{
+        width: 140px;
+        height: 140px;
+    }
+
+    section{
+        padding: 40px 20px;
+    }
+
+    .projects{
+        grid-template-columns: 1fr;
+    }
+
+    input,
+    textarea{
+        width: 100%;
+    }
 }

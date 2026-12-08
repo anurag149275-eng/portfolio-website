@@ -1,3 +1,6 @@
+html{
+    scroll-behavior: smooth;
+}
 body{
     text-align:center;
     font-family:Arial;
@@ -225,4 +228,82 @@ footer{
     textarea{
         width: 100%;
     }
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav ul li a:hover{
+    color: #041416;
+}
+.project-card{
+    transition: all 0.3s ease;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+button{
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.05);
+    background-color: #020c0d;
+    color: white;
+}
+.profile{
+    border-radius: 50%;
+    border: 4px solid #021012;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.profile:hover{
+    transform: scale(1.05);
+}
+#topBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50%;
+    background: #030e0f;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+#typing{
+    font-size: 20px;
+    color: #02090a;
+    font-weight: bold;
+    min-height: 30px;
+}
+.project-card button{
+    background: #000708;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project-card button:hover{
+    background: #010a0b;
+    transform: scale(1.05);
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+.project-card button {
+  margin: 4px 0;
 }

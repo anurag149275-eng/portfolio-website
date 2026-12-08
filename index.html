@@ -12,21 +12,21 @@
         <li><a href="#">Contact</a></li>
     </ul>
 </nav>
-<h2>I build modern websites.</h2>
-
-<p>
-Learning Web Development, SQL, Excel and Power BI.
-</p>
     <title>Anurag Sharma</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <img src="profile.jpg.jpg" alt="Anurag Sharma" class="profile">
 <h1>Hello, I'm Anurag Sharma</h1>
-<p>BCA Graduate | Aspiring Software Developer</p>
+<p id="typing"></p>
 <a href="resume/resumeAnurag_Sharma_Resume.pdf.pdf" download>
 <button>Download Resume</button>
 </a>
+<h2>I build modern websites.</h2>
+
+<p>
+Learning Web Development, SQL, Excel and Power BI.
+</p>
 <section id="about">
 
 <h2>About Me</h2>
@@ -37,21 +37,13 @@ Hello! My name is Anurag Sharma. I am a BCA Graduate and an aspiring Software De
 
 </section>
 <section id="contact">
-
-<h2>Contact Me</h2>
-
-<form>
-
-<input type="text" placeholder="Your Name">
-
-<input type="email" placeholder="Your Email">
-
-<textarea placeholder="Your Message"></textarea>
-
-<button type="submit">Send Message</button>
-
-</form>
-
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
 </section>
 <section id="skills">
 <h2>My Skills</h2>
@@ -77,10 +69,14 @@ Hello! My name is Anurag Sharma. I am a BCA Graduate and an aspiring Software De
 <h3>Portfolio Website</h3>
 <p>Personal portfolio built using HTML and CSS.</p>
 <a href="https://anurag149275-eng.github.io/portfolio-website/" target="_blank">
-    <button>View Project</button>
+    <button>Live Demo</button>
+</a>
+
+<a 
+href="https://github.com/anurag149275-eng/portfolio-website" target="_blank">
+    <button>GitHub Code</button>
 </a>
 </div>
-
 <div class="project-card">
 <h3>Calculator</h3>
 <p>Simple calculator using HTML, CSS and JavaScript.</p>
@@ -100,17 +96,16 @@ Hello! My name is Anurag Sharma. I am a BCA Graduate and an aspiring Software De
 </div>
 
 </section>
-<script src="script.js"></script>
 <footer>
-
-<p>© 2026 Anurag Sharma | All Rights Reserved</p>
-
+    <p>© 2026 Anurag Sharma | Built with HTML, CSS & JavaScript</p>
 <div class="social-links">
 <a href="https://github.com/anurag149275-eng" target="_blank">GitHub</a>
 <a href="https://www.linkedin.com/in/anurag-sharma-089578368/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BRLSIV0s6SUyNQUygdBry9Q%3D%3D" target="_blank">LinkedIn</a>
 <a href="mailto:anurag149275@gmail.com">Email</a>
 </div>
-
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+<button id="topBtn" onclick="topFunction()">⬆</button>
 </body>
 </html>
